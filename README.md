@@ -1,2 +1,2 @@
 # illustrator-work
-cv , icon , Logo , business card , 
+cv , icon , Logo , business card 
